@@ -1,0 +1,408 @@
+{
+  "dataset": {
+    "rows": 284807,
+    "columns": 31,
+    "features": [
+      "Time",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6",
+      "V7",
+      "V8",
+      "V9",
+      "V10",
+      "V11",
+      "V12",
+      "V13",
+      "V14",
+      "V15",
+      "V16",
+      "V17",
+      "V18",
+      "V19",
+      "V20",
+      "V21",
+      "V22",
+      "V23",
+      "V24",
+      "V25",
+      "V26",
+      "V27",
+      "V28",
+      "Amount"
+    ],
+    "target": "Class",
+    "missing_values": 0,
+    "duplicate_rows": 1081,
+    "time_span_hours": 48.0
+  },
+  "class_distribution": {
+    "legitimate": 284315,
+    "fraudulent": 492,
+    "fraud_percentage": 0.1727,
+    "imbalance_ratio": 577.88
+  },
+  "amount_stats": {
+    "overall": {
+      "mean": 88.35,
+      "median": 22.0,
+      "std": 250.12,
+      "min": 0.0,
+      "max": 25691.16,
+      "p95": 365.0
+    },
+    "legitimate": {
+      "mean": 88.29,
+      "median": 22.0,
+      "std": 250.11,
+      "min": 0.0,
+      "max": 25691.16,
+      "p95": 364.41
+    },
+    "fraudulent": {
+      "mean": 122.21,
+      "median": 9.25,
+      "std": 256.68,
+      "min": 0.0,
+      "max": 2125.87,
+      "p95": 640.9
+    }
+  },
+  "hourly_pattern": [
+    {
+      "hour": 0,
+      "total": 7695,
+      "fraud": 6,
+      "fraud_rate_pct": 0.078
+    },
+    {
+      "hour": 1,
+      "total": 4220,
+      "fraud": 10,
+      "fraud_rate_pct": 0.237
+    },
+    {
+      "hour": 2,
+      "total": 3328,
+      "fraud": 57,
+      "fraud_rate_pct": 1.7127
+    },
+    {
+      "hour": 3,
+      "total": 3492,
+      "fraud": 17,
+      "fraud_rate_pct": 0.4868
+    },
+    {
+      "hour": 4,
+      "total": 2209,
+      "fraud": 23,
+      "fraud_rate_pct": 1.0412
+    },
+    {
+      "hour": 5,
+      "total": 2990,
+      "fraud": 11,
+      "fraud_rate_pct": 0.3679
+    },
+    {
+      "hour": 6,
+      "total": 4101,
+      "fraud": 9,
+      "fraud_rate_pct": 0.2195
+    },
+    {
+      "hour": 7,
+      "total": 7243,
+      "fraud": 23,
+      "fraud_rate_pct": 0.3175
+    },
+    {
+      "hour": 8,
+      "total": 10276,
+      "fraud": 9,
+      "fraud_rate_pct": 0.0876
+    },
+    {
+      "hour": 9,
+      "total": 15838,
+      "fraud": 16,
+      "fraud_rate_pct": 0.101
+    },
+    {
+      "hour": 10,
+      "total": 16598,
+      "fraud": 8,
+      "fraud_rate_pct": 0.0482
+    },
+    {
+      "hour": 11,
+      "total": 16856,
+      "fraud": 53,
+      "fraud_rate_pct": 0.3144
+    },
+    {
+      "hour": 12,
+      "total": 15420,
+      "fraud": 17,
+      "fraud_rate_pct": 0.1102
+    },
+    {
+      "hour": 13,
+      "total": 15365,
+      "fraud": 17,
+      "fraud_rate_pct": 0.1106
+    },
+    {
+      "hour": 14,
+      "total": 16570,
+      "fraud": 23,
+      "fraud_rate_pct": 0.1388
+    },
+    {
+      "hour": 15,
+      "total": 16461,
+      "fraud": 26,
+      "fraud_rate_pct": 0.1579
+    },
+    {
+      "hour": 16,
+      "total": 16453,
+      "fraud": 22,
+      "fraud_rate_pct": 0.1337
+    },
+    {
+      "hour": 17,
+      "total": 16166,
+      "fraud": 29,
+      "fraud_rate_pct": 0.1794
+    },
+    {
+      "hour": 18,
+      "total": 17039,
+      "fraud": 33,
+      "fraud_rate_pct": 0.1937
+    },
+    {
+      "hour": 19,
+      "total": 15649,
+      "fraud": 19,
+      "fraud_rate_pct": 0.1214
+    },
+    {
+      "hour": 20,
+      "total": 16756,
+      "fraud": 18,
+      "fraud_rate_pct": 0.1074
+    },
+    {
+      "hour": 21,
+      "total": 17703,
+      "fraud": 16,
+      "fraud_rate_pct": 0.0904
+    },
+    {
+      "hour": 22,
+      "total": 15441,
+      "fraud": 9,
+      "fraud_rate_pct": 0.0583
+    },
+    {
+      "hour": 23,
+      "total": 10938,
+      "fraud": 21,
+      "fraud_rate_pct": 0.192
+    }
+  ],
+  "amount_buckets": [
+    {
+      "bucket": "$0-10",
+      "total": 100264,
+      "fraud": 249,
+      "fraud_rate_pct": 0.2483
+    },
+    {
+      "bucket": "$10-50",
+      "total": 90781,
+      "fraud": 57,
+      "fraud_rate_pct": 0.0628
+    },
+    {
+      "bucket": "$50-100",
+      "total": 37254,
+      "fraud": 56,
+      "fraud_rate_pct": 0.1503
+    },
+    {
+      "bucket": "$100-500",
+      "total": 47366,
+      "fraud": 95,
+      "fraud_rate_pct": 0.2006
+    },
+    {
+      "bucket": "$500-1000",
+      "total": 6202,
+      "fraud": 26,
+      "fraud_rate_pct": 0.4192
+    },
+    {
+      "bucket": "$1000+",
+      "total": 2940,
+      "fraud": 9,
+      "fraud_rate_pct": 0.3061
+    }
+  ],
+  "correlations": {
+    "top_positive": {
+      "V11": 0.1549,
+      "V4": 0.1334,
+      "V2": 0.0913,
+      "V21": 0.0404,
+      "V19": 0.0348
+    },
+    "top_negative": {
+      "V17": -0.3265,
+      "V14": -0.3025,
+      "V12": -0.2606,
+      "V10": -0.2169,
+      "V16": -0.1965
+    },
+    "top_absolute": [
+      {
+        "feature": "V17",
+        "correlation": -0.3265
+      },
+      {
+        "feature": "V14",
+        "correlation": -0.3025
+      },
+      {
+        "feature": "V12",
+        "correlation": -0.2606
+      },
+      {
+        "feature": "V10",
+        "correlation": -0.2169
+      },
+      {
+        "feature": "V16",
+        "correlation": -0.1965
+      },
+      {
+        "feature": "V3",
+        "correlation": -0.193
+      },
+      {
+        "feature": "V7",
+        "correlation": -0.1873
+      },
+      {
+        "feature": "V11",
+        "correlation": 0.1549
+      },
+      {
+        "feature": "V4",
+        "correlation": 0.1334
+      },
+      {
+        "feature": "V18",
+        "correlation": -0.1115
+      }
+    ]
+  },
+  "top_feature_shifts": [
+    {
+      "feature": "V17",
+      "legit_mean": 0.0115,
+      "fraud_mean": -6.6658,
+      "abs_diff": 6.6774,
+      "corr_with_class": -0.3265
+    },
+    {
+      "feature": "V14",
+      "legit_mean": 0.0121,
+      "fraud_mean": -6.9717,
+      "abs_diff": 6.9838,
+      "corr_with_class": -0.3025
+    },
+    {
+      "feature": "V12",
+      "legit_mean": 0.0108,
+      "fraud_mean": -6.2594,
+      "abs_diff": 6.2702,
+      "corr_with_class": -0.2606
+    },
+    {
+      "feature": "V10",
+      "legit_mean": 0.0098,
+      "fraud_mean": -5.6769,
+      "abs_diff": 5.6867,
+      "corr_with_class": -0.2169
+    },
+    {
+      "feature": "V16",
+      "legit_mean": 0.0072,
+      "fraud_mean": -4.1399,
+      "abs_diff": 4.1471,
+      "corr_with_class": -0.1965
+    },
+    {
+      "feature": "V3",
+      "legit_mean": 0.0122,
+      "fraud_mean": -7.0333,
+      "abs_diff": 7.0455,
+      "corr_with_class": -0.193
+    },
+    {
+      "feature": "V7",
+      "legit_mean": 0.0096,
+      "fraud_mean": -5.5687,
+      "abs_diff": 5.5784,
+      "corr_with_class": -0.1873
+    },
+    {
+      "feature": "V11",
+      "legit_mean": -0.0066,
+      "fraud_mean": 3.8002,
+      "abs_diff": 3.8067,
+      "corr_with_class": 0.1549
+    },
+    {
+      "feature": "V4",
+      "legit_mean": -0.0079,
+      "fraud_mean": 4.542,
+      "abs_diff": 4.5499,
+      "corr_with_class": 0.1334
+    },
+    {
+      "feature": "V18",
+      "legit_mean": 0.0039,
+      "fraud_mean": -2.2463,
+      "abs_diff": 2.2502,
+      "corr_with_class": -0.1115
+    },
+    {
+      "feature": "V1",
+      "legit_mean": 0.0083,
+      "fraud_mean": -4.7719,
+      "abs_diff": 4.7802,
+      "corr_with_class": -0.1013
+    },
+    {
+      "feature": "V9",
+      "legit_mean": 0.0045,
+      "fraud_mean": -2.5811,
+      "abs_diff": 2.5856,
+      "corr_with_class": -0.0977
+    }
+  ],
+  "key_patterns": [
+    "Severe class imbalance: 492 fraud cases out of 284,807 transactions (0.1727%), a 577.88:1 ratio.",
+    "Fraudulent transactions have a lower median amount ($9.25) than legitimate ones ($22.00), though mean fraud amount ($122.21) is higher due to high-value outliers.",
+    "Strongest negative correlations with Class are V17 (-0.326), V14 (-0.303), and V12 (-0.261); strongest positive correlations are V11 (0.155) and V4 (0.133).",
+    "Dataset contains 1,081 exact duplicate rows (investigated during preprocessing for potential train/test leakage) and 0 missing values."
+  ]
+}

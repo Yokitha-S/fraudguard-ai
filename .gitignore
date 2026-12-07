@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Data (large CSVs/parquets should not be committed to GitHub)
+data/raw/*.csv
+data/processed/*.csv
+data/processed/*.parquet
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+
+# Environment & IDE
+.env
+.vscode/
+.idea/
+.DS_Store

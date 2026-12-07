@@ -1,0 +1,34 @@
+{
+  "raw_rows": 284807,
+  "clean_rows": 283726,
+  "splits": {
+    "train": {
+      "rows": 181584,
+      "fraud": 302
+    },
+    "val": {
+      "rows": 45396,
+      "fraud": 76
+    },
+    "test": {
+      "rows": 56746,
+      "fraud": 95
+    }
+  },
+  "leakage_investigation": {
+    "target_excluded_from_features": true,
+    "feature_count": 30,
+    "exact_duplicate_rows": 1081,
+    "duplicate_fraud_rows": 19,
+    "duplicate_legit_rows": 1062,
+    "max_feature_target_abs_corr": {
+      "feature": "V17",
+      "abs_correlation": 0.3265
+    },
+    "findings": [
+      "Found 1,081 exact duplicate rows (19 fraud, 1,062 legitimate). If split before deduplication, identical rows can leak across train and test sets; we deduplicate prior to splitting.",
+      "Max absolute feature-target correlation is V17 (0.3265), confirming no single proxy column leaks the target label.",
+      "Time and Amount are scaled using RobustScaler fit strictly inside training folds/splits to prevent distribution leakage from validation or test sets."
+    ]
+  }
+}

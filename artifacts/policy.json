@@ -1,0 +1,70 @@
+{
+  "thresholds": {
+    "t_review": 0.05,
+    "t_block": 0.245
+  },
+  "rules": {
+    "APPROVE": "fraud_probability < 0.0500",
+    "REVIEW": "0.0500 <= fraud_probability < 0.2450",
+    "BLOCK": "fraud_probability >= 0.2450"
+  },
+  "optimization_rationale": {
+    "t_block_criterion": "Lowest validation threshold achieving >= 92% precision on auto-blocked transactions.",
+    "t_review_criterion": "Lowest validation threshold maximizing fraud capture while keeping manual review queue <= 0.5% of transactions.",
+    "tradeoffs": "Lowering t_review catches more fraud (fewer False Negatives / lower fraud loss) at the cost of sending more legitimate transactions to manual review. Raising t_block reduces False Positive blocks (less customer friction and declined legitimate cards) by routing borderline cases to REVIEW instead of an immediate hard block."
+  },
+  "validation_policy_evaluation": {
+    "total_transactions": 45396,
+    "total_fraud": 76,
+    "total_legit": 45320,
+    "approve": {
+      "count": 45293,
+      "pct_of_total": 99.773,
+      "fraud_count": 9,
+      "legit_count": 45284
+    },
+    "review": {
+      "count": 33,
+      "pct_of_total": 0.073,
+      "fraud_count": 2,
+      "legit_count": 31
+    },
+    "block": {
+      "count": 70,
+      "pct_of_total": 0.154,
+      "fraud_count": 65,
+      "legit_count": 5
+    },
+    "fraud_capture_rate_review_plus_block": 0.8816,
+    "block_precision": 0.9286,
+    "false_positive_block_rate": 0.00011,
+    "review_queue_rate": 0.00073
+  },
+  "test_policy_evaluation": {
+    "total_transactions": 56746,
+    "total_fraud": 95,
+    "total_legit": 56651,
+    "approve": {
+      "count": 56616,
+      "pct_of_total": 99.771,
+      "fraud_count": 18,
+      "legit_count": 56598
+    },
+    "review": {
+      "count": 42,
+      "pct_of_total": 0.074,
+      "fraud_count": 0,
+      "legit_count": 42
+    },
+    "block": {
+      "count": 88,
+      "pct_of_total": 0.155,
+      "fraud_count": 77,
+      "legit_count": 11
+    },
+    "fraud_capture_rate_review_plus_block": 0.8105,
+    "block_precision": 0.875,
+    "false_positive_block_rate": 0.000194,
+    "review_queue_rate": 0.00074
+  }
+}
