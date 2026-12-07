@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import io
 import os
-from functools import lru_cache
+import threading
 from typing import Any
 
 import pandas as pd
@@ -39,9 +39,22 @@ app.add_middleware(
 )
 
 
-@lru_cache(maxsize=1)
+_service_lock = threading.Lock()
+_service_instance: FraudPredictorService | None = None
+
+
 def get_service() -> FraudPredictorService:
-    return FraudPredictorService()
+    global _service_instance
+    if _service_instance is None:
+        with _service_lock:
+            if _service_instance is None:
+                _service_instance = FraudPredictorService()
+    return _service_instance
+
+
+@app.get("/")
+def root() -> dict[str, str]:
+    return {"service": "FraudGuard AI API", "status": "ok", "docs": "/docs"}
 
 
 @app.get("/health", response_model=HealthResponse)
